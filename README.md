@@ -1,4 +1,4 @@
-
+## Inteligência artificial com foco em consultoria para o mercado financeiro
 
 ## 🏛️ 1. Foco Estratégico: Mercado Financeiro & BPO
 O sistema foi integralmente adaptado para ter como **foco único e principal o Mercado Financeiro e operações de BPO**:
