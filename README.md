@@ -1,7 +1,4 @@
-# SENTINEL FINANCIAL & BPO INTELLIGENCE | SAO System v2.0
-> **Assistente Estratégico Soberano para o Mercado Financeiro, Gestão de AUM, BPO Financeiro e Integração Nativa com Excel (.xlsx)**
 
----
 
 ## 🏛️ 1. Foco Estratégico: Mercado Financeiro & BPO
 O sistema foi integralmente adaptado para ter como **foco único e principal o Mercado Financeiro e operações de BPO**:
